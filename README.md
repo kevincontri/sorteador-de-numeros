@@ -36,7 +36,7 @@ sorteador-numeros-rocket/
 
 ## Como executar
 
-Basta acessar o deploy do projeto pelo GitHub Pages: Aqui
+Basta acessar o deploy do projeto pelo GitHub Pages: [Aqui](https://kevincontri.github.io/sorteador-de-numeros/)
 
 ## 🎓 Sobre o projeto
 
